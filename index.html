@@ -383,7 +383,7 @@ lb.onclick=e=>{if(e.target===lb)close()};addEventListener("keydown",e=>{if(lb.hi
 let x0=null;lb.addEventListener("touchstart",e=>x0=e.touches[0].clientX,{passive:true});lb.addEventListener("touchend",e=>{if(x0===null)return;const d=e.changedTouches[0].clientX-x0;if(!single&&Math.abs(d)>40)show(k+(d<0?1:-1));x0=null})}</script>
 <button type="button" id="xmMusic" aria-label="Bật nhạc nền">♪<span>Bật nhạc Giáng sinh</span></button>
 <script>{const q=new URLSearchParams(location.search).get("theme"),d=new Date(),m=d.getMonth()+1;
-const on=q==="xmas"||(q!=="off"&&m===12);
+const on=q==="xmas";
 if(on){document.documentElement.classList.add("xmas");
  const btn=document.getElementById("xmMusic");let au=null;
  btn.onclick=()=>{if(!au){au=new Audio("video/xmas.m4a?v=2");au.loop=true;au.volume=.35}
